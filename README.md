@@ -1,4 +1,8 @@
-﻿<div align="center">
+﻿<p align="center">
+  <a href="https://surjolive.github.io/"><img src="https://img.shields.io/badge/Website-surjolive.github.io-10121a?style=for-the-badge&logo=google-chrome&logoColor=white" alt="SURJO LIVE website"></a>
+</p>
+
+<div align="center">
   <img src="assets/surjolive1.png" alt="SURJO LIVE main logo" width="140" />
 </div>
 
