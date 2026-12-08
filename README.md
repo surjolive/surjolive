@@ -103,7 +103,9 @@ The best way to support SURJO LIVE is to subscribe, join the community, share co
 
 ## 🏆 GAMING STATS & ACHIEVEMENTS
 
-![SURJO LIVE GitHub trophies](https://github-profile-trophy.vercel.app/?username=surjolive&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## 🏅 GitHub Activity
+
+View my public GitHub activity and repositories at [github.com/surjolive](https://github.com/surjolive).
 
 # 💻 Tech Stack
 
