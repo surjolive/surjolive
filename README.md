@@ -18,7 +18,7 @@
   <a href="https://github.com/surjolive"><img src="https://img.shields.io/badge/GitHub-surjolive-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
   <a href="https://github.com/surjolive/LIZARD"><img src="https://img.shields.io/badge/Building-LIZARD-E95420?style=for-the-badge&logo=rust" alt="Building LIZARD"></a>
   <a href="https://www.youtube.com/@issurjolive"><img src="https://img.shields.io/badge/YouTube-Live%20content-FF0000?style=for-the-badge&logo=youtube" alt="YouTube"></a>
-  <a href="https://discord.gg/Et777hb6aU"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord community"></a>
+  <a href="https://discord.gg/XYfw2wvD6P"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord community"></a>
 </p>
 
 # SURJO LIVE - Gamer Profile
@@ -51,7 +51,7 @@ Welcome to SURJO LIVE! I'm a **gamer and content creator** focused on gaming ses
 
 - 🎮 Building entertaining gaming and live-stream experiences
 - 🦎 Developing [LIZARD](https://github.com/surjolive/LIZARD), a native Rust programming language
-- 🧠 Creating [i-have-adhd](https://github.com/ayghri/i-have-adhd), an action-first assistant skill
+- 🧠 Creating [i-have-adhd](https://github.com/surjolive/i-have-adhd), an action-first assistant skill
 - 🛠️ Improving developer tools, CLI workflows, and open-source documentation
 
 ## 🎯 PLAYER ACHIEVEMENTS & SKILLS
@@ -87,7 +87,7 @@ Welcome to SURJO LIVE! I'm a **gamer and content creator** focused on gaming ses
 The best way to support SURJO LIVE is to subscribe, join the community, share content, and participate in streams and discussions.
 
 [![YouTube](https://img.shields.io/badge/Subscribe-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@issurjolive?sub_confirmation=1)
-[![Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Et777hb6aU)
+[![Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/XYfw2wvD6P)
 
 ## 🎮 GAMING PLATFORMS & COMMUNITIES
 
@@ -97,7 +97,7 @@ The best way to support SURJO LIVE is to subscribe, join the community, share co
 **Instagram** 📸 - [surjoislive_](https://www.instagram.com/surjoislive_)  
 **TikTok** 🎵 - [surjoislive](https://vm.tiktok.com/ZS92d73AS3Gek-rtguQ/)  
 **Facebook** 👍 - [surjoislive](https://www.facebook.com/surjoislive)  
-**Discord** 💬 - [Join Community](https://discord.gg/Et777hb6aU)  
+**Discord** 💬 - [Join Community](https://discord.gg/XYfw2wvD6P)  
 **Telegram** ✈️ - [surjoislive](https://t.me/surjoislive)  
 **WhatsApp** 📱 - [Community Group](https://chat.whatsapp.com/L4cx8Y5jHeM9mOY574dQ0B)  
 
