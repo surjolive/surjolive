@@ -146,18 +146,13 @@ View my public GitHub activity and repositories at [github.com/surjolive](https:
 # 📊 GitHub Stats
 
 <div align="center">
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=surjolive&theme=radical" alt="GitHub profile summary">
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surjolive&theme=radical" alt="GitHub statistics">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surjolive&theme=radical" alt="Repositories by language">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=surjolive&theme=radical" alt="Most committed languages">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=surjolive&theme=radical&utcOffset=8" alt="GitHub productive time">
-  <img height="169em" src="https://github-readme-stats.vercel.app/api?username=surjolive&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="SURJO LIVE GitHub stats">
-  <img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=surjolive&theme=radical" alt="SURJO LIVE GitHub contribution streak">
+  <img height="158" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=surjolive&theme=radical" alt="GitHub profile summary">
+  <img height="158" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surjolive&theme=radical" alt="GitHub statistics">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surjolive&theme=radical" alt="Repositories by language">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=surjolive&theme=radical" alt="Most committed languages">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=surjolive&theme=radical&utcOffset=6" alt="GitHub productive time">
+  <img height="169" src="https://streak-stats.demolab.com?user=surjolive&theme=radical&hide_border=false" alt="SURJO LIVE GitHub contribution streak">
 </div>
-
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=surjolive&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=surjolive&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=surjolive&theme=dark&hide_border=false)
 
 <!-- Snake Game Repo View -->
 
