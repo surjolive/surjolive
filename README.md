@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/surjolive.png" alt="SURJO LIVE social media banner" width="820" />
+  <img src="https://yt3.googleusercontent.com/slcXneO1HvkEZhSmWneUpn-nulenk5IbviuNwWSPvrL7VGqgmz36zD1kNpO99fE5vNQv6HSI=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj" alt="SURJO LIVE YouTube banner" width="820" />
 </div>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <a href="https://discord.gg/Et777hb6aU"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord community"></a>
 </p>
 
-# 🎮 SURJO LIVE - GAMER PROFILE
+# SURJO LIVE - Gamer Profile
 
 ```
 ╔════════════════════════════════════════╗
@@ -27,21 +27,21 @@
 ╚════════════════════════════════════════╝
 ```
 
-> **Pro Gamer | Content Creator | Streamer | Community Builder | Tech Enthusiast**
+> **Gamer | Content Creator | Streamer | Community Builder | Tech Enthusiast**
 
-🎮 **Gaming Setup Ready**  
-🎥 **Streaming Live:** YouTube • TikTok • Discord • Twitch  
-💬 **Contact:** surjolivemailbox@gmail.com  
-🌍 **Base:** Bangladesh  
-🚨 **Status:** 🔴 LIVE ON ALL PLATFORMS  
+🎮 **Gaming setup:** Active  
+🎥 **Streaming:** YouTube • TikTok • Discord  
+💬 **Contact:** [surjolivemailbox@gmail.com](mailto:surjolivemailbox@gmail.com)  
+🌍 **Based in:** Bangladesh  
+🚨 **Live schedule:** Announced on social channels  
 
 ---
 
 ## 👾 ABOUT THE PLAYER
 
-Welcome to SURJO LIVE! I'm a **pro gamer & content creator** dedicated to streaming epic gaming sessions, creating awesome tutorials, and building a thriving gaming community. Whether it's competitive gameplay, tech gaming content, or just vibing with the community—I'm here to level up your gaming experience! 
+Welcome to SURJO LIVE! I'm a **gamer and content creator** focused on gaming sessions, tutorials, and building a welcoming community. Whether it's competitive gameplay, tech-focused gaming content, or casual conversations, I aim to make every stream and project more enjoyable.
 
-⚡ **Catch me streaming live across all platforms - YouTube, TikTok, Discord, and more!**
+⚡ **Watch and join the community on YouTube, TikTok, Discord, and other linked platforms.**
 
 ## 🚀 CURRENT FOCUS
 
@@ -52,22 +52,15 @@ Welcome to SURJO LIVE! I'm a **pro gamer & content creator** dedicated to stream
 
 ## 🎯 PLAYER ACHIEVEMENTS & SKILLS
 
-### 🏅 Gaming Achievements
-- 🥇 Pro Gamer with 1000+ Stream Hours
-- 🎬 Content Creator & Streamer
-- 👥 Community Manager & Builder
-- 🔥 Viral Gaming Content Creator
-- 💯 500K+ Followers Across Platforms
-- ⭐ Trending Creator Badge
-- 🎖️ Community Verified Account
-- 🏆 Gaming Champion
-- 📡 Multi-Platform Broadcaster
-- 💎 Premium Member Status
-- 🎪 Event Organizer & Host
-- 🌟 Influencer Level: PRO
-- 📱 Tech Gaming Expert
-- 🎮 Speedrunner & Challenger
-- 🔔 Notification Bell Enabled
+### 🏅 Gaming & Community
+- 🥇 Active gamer and streamer
+- 🎬 Gaming content creator
+- 👥 Community manager and builder
+- 📡 Multi-platform broadcaster
+- 🎪 Event host
+- 📱 Tech gaming enthusiast
+- 🎮 Competitive and casual gameplay
+- 🔔 Live updates shared through social channels
 
 ### ⚙️ GAMING RIG & SETUP
 - 🖥️ High-End Gaming PC
@@ -85,13 +78,12 @@ Welcome to SURJO LIVE! I'm a **pro gamer & content creator** dedicated to stream
 | Saturday | 🔴 LIVE EVENTS | All Platforms |
 | Sunday | 🟡 Community Time | Discord Community |
 
-## 🎁 SUPPORT THE STREAM
+## 🎁 SUPPORT THE COMMUNITY
 
-Love the content? Support SURJO LIVE and get exclusive perks! 💰
+The best way to support SURJO LIVE is to subscribe, join the community, share content, and participate in streams and discussions.
 
-[![Buy Me a Coffee](https://img.shields.io/badge/💰%20Buy%20Me-Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/)
-[![GitHub Sponsors](https://img.shields.io/badge/⭐%20Become%20a-Sponsor-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sponsors)
-[![Donate via PayPal](https://img.shields.io/badge/💳%20Support-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/)
+[![YouTube](https://img.shields.io/badge/Subscribe-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@issurjolive?sub_confirmation=1)
+[![Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Et777hb6aU)
 
 ## 🎮 GAMING PLATFORMS & COMMUNITIES
 
@@ -111,7 +103,7 @@ Love the content? Support SURJO LIVE and get exclusive perks! 💰
 
 ## 🏆 GAMING STATS & ACHIEVEMENTS
 
-![](https://github-profile-trophy.vercel.app/?username=surjolive&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+![SURJO LIVE GitHub trophies](https://github-profile-trophy.vercel.app/?username=surjolive&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 # 💻 Tech Stack
 
@@ -148,18 +140,18 @@ Love the content? Support SURJO LIVE and get exclusive perks! 💰
 # 📊 GitHub Stats
 
 <div align="center">
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=surjolive&theme=radical">
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surjolive&theme=radical">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surjolive&theme=radical">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=surjolive&theme=radical">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=surjolive&theme=radical&utcOffset=8">
-  <img height="169em" src="https://github-readme-stats.vercel.app/api?username=surjolive&theme=radical&hide_border=false&include_all_commits=false&count_private=false">
-  <img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=surjolive&theme=radical">
+  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=surjolive&theme=radical" alt="GitHub profile summary">
+  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surjolive&theme=radical" alt="GitHub statistics">
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surjolive&theme=radical" alt="Repositories by language">
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=surjolive&theme=radical" alt="Most committed languages">
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=surjolive&theme=radical&utcOffset=8" alt="GitHub productive time">
+  <img height="169em" src="https://github-readme-stats.vercel.app/api?username=surjolive&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="SURJO LIVE GitHub stats">
+  <img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=surjolive&theme=radical" alt="SURJO LIVE GitHub contribution streak">
 </div>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=surjolive&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
-![](https://github-readme-stats.vercel.app/api?username=surjolive&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=surjolive&theme=dark&hide_border=false)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=surjolive&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=surjolive&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=surjolive&theme=dark&hide_border=false)
 
 <!-- Snake Game Repo View -->
 
@@ -170,16 +162,16 @@ Love the content? Support SURJO LIVE and get exclusive perks! 💰
 ## 🌐 Socials
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/surjoislive_)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=facebook&logoColor=white)](https://www.facebook.com/surjoislive)
+[![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=telegram&logoColor=white)](https://t.me/surjoislive)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@issurjolive?sub_confirmation=1)
 
 ### ✍️ Random Dev Quote
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
 
-![](https://github-contributor-stats.vercel.app/api?username=surjolive&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![Top contributed repositories](https://github-contributor-stats.vercel.app/api?username=surjolive&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
